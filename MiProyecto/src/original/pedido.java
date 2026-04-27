@@ -4,7 +4,7 @@ package original;
  * Clase que representa un pedido de un cliente.
  * Contiene información básica como nombre, dirección, producto,
  * cantidad, precio y estado de envío.
- * 
+ *
  * @author Sergio
  * @version 1.0
  */
@@ -30,7 +30,7 @@ public class pedido {
 
     /**
      * Constructor de la clase pedido.
-     * 
+     *
      * @param n Nombre del cliente
      * @param d Dirección del cliente
      * @param p Producto solicitado
@@ -63,7 +63,7 @@ public class pedido {
      * Calcula el total del pedido aplicando descuentos:
      * - 10% de descuento si la cantidad es mayor a 10
      * - Descuento adicional de 20€ si el total supera 200€
-     * 
+     *
      * @return Total final del pedido
      */
     public double calc() {
@@ -97,7 +97,7 @@ public class pedido {
 
         System.out.println("Total: " + t);
 
-        if (e == false) {
+        if (!e) {
             System.out.println("Pedido no enviado");
         } else {
             System.out.println("Pedido enviado");
